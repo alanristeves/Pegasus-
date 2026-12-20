@@ -2,6 +2,509 @@
   "name": "GFS Catalog-fpkg",
   "packages": [
     {
+      "titleId": "PPSA01649",
+      "title": "Call of Duty Modern Warfare 4",
+      "version": "01.113.000",
+      "sizeBytes": 127646428037,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1419/30ccf45cc2c69a803b04bb50e2ea827050ce0d193485d9cb.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/ntlilehqzcqp"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/eNyLyZ8JiU"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/e2mIfV5ZxO"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/htZrZmnv7V"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA36992",
+      "title": "KYOTO XANADU The Blooming Phantom",
+      "version": "01.004.001",
+      "sizeBytes": 9771050598,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1005/a6cdd6022c3d8b243858b410540d25b2580434d2da07d6b3.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/9QWmpng0LzEB/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/xqd8tf0imzzg"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/xnClitF1qh"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade Zero",
+      "version": "01.304.642",
+      "sizeBytes": 133466108723,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/403f5d09dbeced62daea7907184de098522d9a5ce1aa4647.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/ywl2mkyhmkqz"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/XeIsrNnN7H"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/SjYiRa65lz"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/vSZ4eP6uDb"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/lOHdHkwMao"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA01316",
+      "title": "Gran Turismo 7",
+      "version": "1.710.000",
+      "sizeBytes": 143881404416,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/1321/3mjMyRiJaq8lw1EFWiTCUJRV.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/t7q506xyoyei"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/g69NklcqHm"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA17786",
+      "title": "Remorse: The List",
+      "version": "01.000.001",
+      "sizeBytes": 5476083302,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1614/b88be7981ece1038a937809f0f35f5471d5aca36d0fab511.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/teib02u90chy"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/r96LQ3yo8C"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA16026",
+      "title": "Project Nightmares Case 36: Henrietta Kedward",
+      "version": "02.000.000",
+      "sizeBytes": 7183332803,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1817/a2684100c4f236ba502a58961d15b452b560337b2484d5d3.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/noxu3jhswd2l"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/PiBbV9n0wj"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA05728",
+      "title": "MY LITTLE PONY: A Maretime Bay Adventure",
+      "version": "01.000.000",
+      "sizeBytes": 2576980378,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0512/TpnlE3Jlfa8Q7uUlMjmAuqkF.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/bw3x5nvodezq"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/y819evaJtR"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA03947",
+      "title": "Dragons: Legends of the Nine Realms",
+      "version": "01.001.000",
+      "sizeBytes": 5830418104,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0615/3lmN4JGjmvO1Jz2bqs3PrelO.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/o33vw6ilkwqk"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/b8UIsx5fVj"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25468",
+      "title": "Atelier Yumia The Alchemist of Memories and The Envisioned Land",
+      "version": "01.007.000",
+      "sizeBytes": 21689584845,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0302/170112c31223961e3fd23dfe56ebe9e83cb811149c115e0b.png",
+      "downloadLinks": [
+        {
+          "name": "1fichier",
+          "url": "https://1fichier.com/?jw3taeyfs3xnu06povto"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/ngcx5l5e35nz"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/INkvQXKoxo"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA02181",
+      "title": "Guilty Gear -Strive-",
+      "version": "02.005.000",
+      "sizeBytes": 25555055411,
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202101/2010/3hxajNDLMtgO2KwJjJpTfYUw.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox pt.1",
+          "url": "https://akirabox.to/LJlGnnYP4G15/file"
+        },
+        {
+          "name": "Akirabox pt.2",
+          "url": "https://akirabox.to/5pVzNqrkZ37w/file"
+        },
+        {
+          "name": "Data pt.1",
+          "url": "https://datanodes.to/ndlazyr1rvpu"
+        },
+        {
+          "name": "Data pt.2",
+          "url": "https://datanodes.to/bfyjslg5va8k"
+        },
+        {
+          "name": "Viki pt.1",
+          "url": "https://vikingfile.com/f/RpAFcpHszS"
+        },
+        {
+          "name": "Viki pt.2",
+          "url": "https://vikingfile.com/f/FDVTQO7QLi"
+        },
+        {
+          "name": "Viki - DLC",
+          "url": "https://vikingfile.com/f/2LP1nX1VDt"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25894",
+      "title": "Death end re;Quest Code Z",
+      "version": "01.002.000",
+      "sizeBytes": 5583457485,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202503/2500/78356ccbbc2b80aad58b8bf5c74e5e96324e31d29e03596a.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/7d5GLqjPLmxR/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/sn87bp2pqvp3"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/OmkqSiCo5U"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA25412",
+      "title": "Venus Vacation PRISM - DEAD OR ALIVE Xtreme -",
+      "version": "01.005.000",
+      "sizeBytes": 12348030976,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1706/77107683aabce2c064ff4dea8c3262fea80e75e96fe79f10.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/dZxG5vjy9mVj/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/z6knghup26gh"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/VK9jAmHkuY"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA16953",
+      "title": "Tales of Xillia Remastered",
+      "version": "01.000.003",
+      "sizeBytes": 17501991731,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1317/c7a769bc24f8985f7b0fae08a92738d5b1275a886b6d4116.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/jar3XDWBg32d/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/kg7g9xpkmt8y"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/USVjgkzhV1"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22828",
+      "title": "Tales of Berseria Remastered",
+      "version": "01.000.005",
+      "sizeBytes": 11703785882,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2321/d18031f5ef919008decc4a56aacf8e762ed1645c593bee61.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/dkD3Yv0JJzLQ/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/cbn4hvn2tg0g"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/bZYePZj5rJ"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA21906",
+      "title": "Once Upon A KATAMARI",
+      "version": "01.000.000",
+      "sizeBytes": 2684354560,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1417/6cc934baee0c52887f8a17dd3d18b3a0871ef56452dd34da.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/2bJG8rDag3OB/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/ejl46bwfqwnm"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/Xnya2vboIn"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA31878",
+      "title": "Legacy of Kain: Defiance Remastered",
+      "version": "01.007.000",
+      "sizeBytes": 13314398618,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0315/75c7b5f3d7a499f08f07d5f4b5cfee00caaf9fca6eaaf4a5.jpg",
+      "downloadLinks": [
+        {
+          "name": "akirabox",
+          "url": "https://akirabox.to/LK0G15rMYG91/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/xclegf3ftyk7"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/JjPqUMkEKr"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA26792",
+      "title": "Atelier Resleriana: The Red Alchemist & the White Guardian",
+      "version": "01.003.002",
+      "sizeBytes": 10415295693,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1101/d598dafaea90f48cabd37f1b7dd9a333a237dcbb2c4a47cf.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/qw1zeqRwVzXy/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/fv6k3we36kmp"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/n41o5uFPdG"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04591",
+      "title": "Crisis Wing",
+      "version": "1.000.000",
+      "sizeBytes": 150323855,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202108/2508/5VJwa2TderEksxp2WU9JD9x8.png",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vikingfile.com/f/6ktLYQV1i9"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/bbivayqf6xnc"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/z1pUN8jgEh"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA20799",
+      "title": "Metaphor: ReFantazio",
+      "version": "01.013.000",
+      "sizeBytes": 37795712205,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2406/e148dc7fa4658360199188e1ed14f9d79d3adeec84c82162.png",
+      "downloadLinks": [
+        {
+          "name": "1fichier",
+          "url": "https://1fichier.com/?4x901b0tq3iwt9lwm222"
+        },
+        {
+          "name": "1fichier - DLC",
+          "url": "https://1fichier.com/?oche2xh92toth9kjd7ax"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/ti9mf9g67kgj"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/ozwaXlk9SC"
+        },
+        {
+          "name": "Data - DLC",
+          "url": "https://datanodes.to/rf0je17fllyw"
+        },
+        {
+          "name": "Viki - DLC",
+          "url": "https://vikingfile.com/f/mDlwjUauIc"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22676",
+      "title": "Neptunia Riders VS Dogoos",
+      "version": "1.000.000",
+      "sizeBytes": 3113851290,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/0415/bddb890c6b2221482d9022a8f4cd85fc8a6848812eaa9a0f.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/M2BGwx5rNmj4/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/uau1i1baj7rp"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/EC7sfl9mUp"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA16817",
+      "title": "Neptunia Game Maker R:Evolution",
+      "version": "01.000.000",
+      "sizeBytes": 9985798963,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202403/2523/d44c9b1c7e7250d131804c256e8823915c9448dda17df849.jpg",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/2WVGrvZO4Gkx/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/l3j87mrir2m6"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/5U3yU75x1l"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA14485",
+      "title": "That Time I Got Reincarnated as a Slime Isekai Chronicles",
+      "version": "1.000.003",
+      "sizeBytes": 6549825126,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202403/2909/1b4283865a6be75932835a58f1ea80d650dfa179872fad37.png",
+      "downloadLinks": [
+        {
+          "name": "Akirabox",
+          "url": "https://akirabox.to/9AqGQ87qrzMn/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/pqqaa061wew3"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/OsOklMsrf3"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA29344",
+      "title": "Beast of Reincarnation",
+      "version": "1.010",
+      "sizeBytes": 32212254720,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/2020/cec4a6a87bc9d6448c79b0cc0d253b15911461deddfc2e87.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/gxv2ff04kp1s"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/natrhAcV6J"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/yaWhxZWbK5"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA02457",
       "title": "Subnautica Below Zero",
       "version": "01.022",
@@ -3936,7 +4439,7 @@
       "downloadLinks": [
         {
           "name": "Viki",
-          "url": "https://vik1ngfile.site/f/tyVtpK1V7k"
+          "url": "https://vikingfile.com/f/tyVtpK1V7k"
         }
       ]
     },
@@ -6041,7 +6544,7 @@
     {
       "titleId": "PPSA20397",
       "title": "Assassins Creed Shadows",
-      "version": "1.019.076",
+      "version": "1.023.086",
       "sizeBytes": 153319595049,
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1815/33f39cad34ac468a040ffed5a43149fb4329ec6c73326838.jpg",
       "downloadLinks": [
@@ -6056,6 +6559,18 @@
         {
           "name": "Viki (+Arabic Lang)",
           "url": "https://vikingfile.com/f/3HXAVFI9N7"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/dporkoe666a1"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/PlwyyA0IKD"
+        },
+        {
+          "name": "1fichier",
+          "url": "https://1fichier.com/?k2wpzhz8uw8lrzinwp95"
         }
       ]
     },

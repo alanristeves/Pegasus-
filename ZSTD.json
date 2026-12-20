@@ -2,6 +2,505 @@
   "name": "GFS Catalog-zstd",
   "packages": [
     {
+      "titleId": "PPSA15870",
+      "title": "Pathfinder: Wrath Of The Righteous",
+      "version": "01.000.014",
+      "sizeBytes": 30612379402,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202108/0418/nynJqIcX9e0sxKVGsq21e80t.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/i012n6kdk60p"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/gIPe0EGMf2"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22803",
+      "title": "King Arthur: Legion IX",
+      "version": "01.001.000",
+      "sizeBytes": 43497281290,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0709/a00af9cccc7a630ae446a9b39dc5e628e71d5324f7c25562.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/q5yayfy2uf4t"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/x7MlgTvsAs"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA17744",
+      "title": "Solasta",
+      "version": "01.000.003",
+      "sizeBytes": 26886495273,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202311/0815/fc31cd8675a257d90d318b0f099567fdef9100c0b32c599b.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/u2poqs32z61a"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/gbogGihrBL"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA27603",
+      "title": "Chains of Freedom",
+      "version": "01.000.003",
+      "sizeBytes": 2856153252,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0413/3fc8a10b426aad37b48c50e99cce77c849f2b625cb4ab50a.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/ogz5fdt84izk"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/LbLxRf8AnN"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade Zero",
+      "version": "01.304.642",
+      "sizeBytes": 133466108723,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2810/403f5d09dbeced62daea7907184de098522d9a5ce1aa4647.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/t0do88njos2g"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/VpfXP2B4X5"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/lOHdHkwMao"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/SjYiRa65lz"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/vSZ4eP6uDb"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04451",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "version": "01.010.002",
+      "sizeBytes": 68719476736,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0711/7mO2To2nF21yRyEd2hNusdFP.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/go8mugguig03"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/smr6WxWxyG"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA17911",
+      "title": "Way of the Hunter 2",
+      "version": "01.000.000",
+      "sizeBytes": 33307471380,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2617/71f5efcf07e721f0a0f9deed7d1bfe427e753c34ae32dd41.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/k0xbj2i5zapu"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/UG9B5BtioK"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA06774",
+      "title": "Armored Core VI: Fires of Rubicon",
+      "version": "01.009.000",
+      "sizeBytes": 49145163284,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/0323/9996e70d0c7df4dfce29285d2b056fd36455527ac62e7d5f.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/z89d003x28s2"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/uLevzBRxRp"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA01532",
+      "title": "Assassin's Creed Valhalla",
+      "version": "01.070.000",
+      "sizeBytes": 175599737897,
+      "posterUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0302/8jomNsyMYDoJnzFkBrr9Rit2.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/qlwegxniz62e"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/UOgR5OoqMJ"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04288",
+      "title": "Resident Evil 2",
+      "version": "01.000.003",
+      "sizeBytes": 23160611144,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/22MNn4z9dJnDmEAtmV4rw3Zq.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/pgyr8x3clh0e"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/2Vn2YmcWUG"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA03952",
+      "title": "Resident Evil 3",
+      "version": "01.000.004",
+      "sizeBytes": 23332409836,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0307/CFAf8koMK6B49DCY5Zk6xFYj.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/cbkjcgygo4fg"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/uHdqBfWtum"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA07412",
+      "title": "Resident Evil 4",
+      "version": "01.590.000",
+      "sizeBytes": 96787088015,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0712/cWZlv5HCWi4sGKuwVRO4c8Xg.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/g78wkzzyfv02"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/eTGzTft6Nv"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA08338",
+      "title": "Marvel's Spider-Man 2",
+      "version": "01.005.001",
+      "sizeBytes": 116876797542,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/60eca3ac155247e21850c7d075d01ebf0f3f5dbf19ccd2a1.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/b2ni5eizc2k0"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/Al6bnQYokM"
+        },
+        {
+          "name": "Data - DLC",
+          "url": "https://datanodes.to/dimpu802scc8"
+        },
+        {
+          "name": "Viki - DLC",
+          "url": "https://vikingfile.com/f/YlJWV16HP0"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA35889",
+      "title": "NBA 2K27",
+      "version": "01.007.000",
+      "sizeBytes": 126261301084,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/c2a2e94cbdc954b737366fc01751f3ba7e6625fda288ebb0.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/w147bbl8eonb"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/vATvDWMrXU"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA12524",
+      "title": "Sailing Era",
+      "version": "01.301.000",
+      "sizeBytes": 8858370048,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202307/1708/395a4d0e5c7c009ca9a476ab512f4314b8e6838c07b6c54d.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/5kac6p6nlq0k"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/eDPr6RJsPF"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA05642",
+      "title": "Relayer",
+      "version": "01.000.010",
+      "sizeBytes": 13164074762,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/1111/Lih1aHLlqpmBYsvpmmJCSfEi.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/2fx60c4nj00q"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/9qxPwDsoKh"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA14718",
+      "title": "My time at Sandrock",
+      "version": "01.004.200",
+      "sizeBytes": 13518409564,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/1323/354c3b1bc6ba78954aa1c0d629112dffc23b16c21005a435.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/u1u8gkmc7jcf"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/FFnpeGeArs"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22174",
+      "title": "KAMITSUBAKI CITY ENSEMBLE",
+      "version": "01.012.000",
+      "sizeBytes": 13776107602,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1404/ecf04aa29750580eb98b34a2ae0d443d4c1d67f3c0d6f867.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/3cbgfp10kbkz"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/5YlyXyimwI"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA09518",
+      "title": "WUCHANG: Fallen Feathers",
+      "version": "1.000.013",
+      "sizeBytes": 17255031112,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/0311/9ae422106574a80dc231d257d458c2a967fe7f0bac58c9e7.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/p4putzf99k3o"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/LGZfopo4fj"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA02633",
+      "title": "Street Fighter 6",
+      "version": "1.000.034",
+      "sizeBytes": 121611998986,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1408/zGQ4MSI0Mzw2nFxZokDpHXxk.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/swzukmdcye7b"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/auz5E5IBJt"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA14396",
+      "title": "METAL GEAR SOLID 2: Sons of Liberty - Master Collection Version",
+      "version": "2.100",
+      "sizeBytes": 13099650253,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1313/f684a94b75573c50184a95ec125b8d934f588d6c5e1c5d91.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/pj5cy43tgzew"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/HvECyiAFfP"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA29101",
+      "title": "Azure Striker Gunvolt Trilogy Enhanced",
+      "version": "1.003.001",
+      "sizeBytes": 6753836073,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2504/4c6f0b066aaa483a52cbe8e31f160c8961bd80a79a90098f.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/643ze72vtmtv"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/vHnJ3NMX7y"
+        },
+        {
+          "name": "Data - Backport",
+          "url": "https://datanodes.to/y0fk2fvkipgv"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/R8hMpihaLY"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA22746",
+      "title": "Card en Ciel",
+      "version": "1.009.001",
+      "sizeBytes": 3629247365,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202408/2706/ea312bfcf9c62dcc4dd67d52a0526cc7a0c5303a1ee5f865.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/e5qg5i8ijlq4"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/meode3l3va"
+        },
+        {
+          "name": "Data - Backport",
+          "url": "https://datanodes.to/hg6pzcch6dhu"
+        },
+        {
+          "name": "Viki - Backport",
+          "url": "https://vikingfile.com/f/xn2QcFM5t5"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA13896",
+      "title": "Shadow Gambit: The Cursed Crew",
+      "version": "1.002.004",
+      "sizeBytes": 15526306775,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/0911/c323ee7a6b744dfb676ebe3f9567086b3d8f45476bae0070.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/t4p3qaxxfv1s"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/3tV9VQi1FF"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA34971",
+      "title": "Hollow Knight Voidheart Edition",
+      "version": "01.000.002",
+      "sizeBytes": 1245540516,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1505/db56a6084b7472aa32ed311aac24889948fb12a5f8d5006d.png",
+      "downloadLinks": [
+        {
+          "name": "Akira",
+          "url": "https://akirabox.to/gXeGOeYLd3Aa/file"
+        },
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/vuzuqdh3xmix"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/UcQ8pnGrOw"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA12544",
+      "title": "Hollow Knight: Silksong",
+      "version": "1.000.010",
+      "sizeBytes": 2534030705,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/d975a2a2d80276d9891d8d3430fb8ec7ed2e4ad807707e76.png",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/8z5a1uy2bysz"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/RkIeQBnLrn"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA04263",
+      "title": "Grand Theft Auto V",
+      "version": "1.011.001",
+      "sizeBytes": 103057740268,
+      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0815/56e31d9b6d0a23b96cf571c8eaf636d00abc34e2a53146dc.jpg",
+      "downloadLinks": [
+        {
+          "name": "Data",
+          "url": "https://datanodes.to/h4q87p4m5nmo"
+        },
+        {
+          "name": "Viki",
+          "url": "https://vikingfile.com/f/F2YEyByELE"
+        }
+      ]
+    },
+    {
       "titleId": "PPSA14404",
       "title": "Metal Gear Solid 3 Snake Eater Master Collection",
       "version": "3.000.002",
@@ -327,17 +826,17 @@
     {
       "titleId": "PPSA14364",
       "title": "Metal Gear Solid Master Collection Version",
-      "version": "1.500",
-      "sizeBytes": 5905580032,
+      "version": "3.000",
+      "sizeBytes": 12090332938,
       "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1312/d0b83161cda35506e95983468091b09097190c0185a64fee.jpg",
       "downloadLinks": [
         {
           "name": "Data",
-          "url": "https://datanodes.to/7t0rqv4netcj"
+          "url": "https://datanodes.to/wepbec4cl240"
         },
         {
           "name": "Viki",
-          "url": "https://vikingfile.com/f/2UxMkUkX1f"
+          "url": "https://vikingfile.com/f/qfzI3WRk4h"
         }
       ]
     },
